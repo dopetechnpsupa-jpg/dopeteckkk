@@ -1,0 +1,10 @@
+[33m7c24623[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m Updated DopeTech ecommerce with white theme, pill-shaped category buttons, and #feda00 color scheme
+[33m24437af[m Add rounded corners and full container fill to Dope Recommendations image - Apply rounded-2xl to all image container elements - Ensure image fills entire container with rounded edges - Maintain consistent styling with overall design
+[33mee9d08f[m Fix Dope Recommendations image styling to match sliding carousel - Remove image stretching and black bars - Apply carousel-style background image approach - Update gradient overlay to horizontal style - Add start-dev.bat for easier server management
+[33m4a83a7d[m Remove jump to categories button - Clean up unused state, function, and JSX
+[33mfb64aa9[m Fix SSR sessionStorage error and update Node.js version - Add browser checks for sessionStorage and upgrade to Node.js 22.x
+[33m06414e1[m Fix 500 error: Add missing getProducts import to product page
+[33me79df39[m Fix loading screens and back navigation - Remove priority attribute error, implement proper loading states, and prevent splash screen on back navigation
+[33m8b86899[m  Production Ready: Cleaned up project, removed unnecessary files, optimized for production
+[33mb46d65c[m Initial commit - DopeTech Enhanced E-commerce Platform
+[33ma4f733e[m  SEO Optimization Complete: Implemented SEO-friendly URLs, structured data, and comprehensive SEO features
